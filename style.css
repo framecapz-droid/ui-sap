@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 40px 8%;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  padding: 13px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+}
+nav button {
+  background: white;
+}
+main {
+  margin-top: 160px;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 16px;
+  border: 1px solid rgba(163, 230, 53, 0.25);
+  border-radius: 50px;
+
+  background: rgba(163, 230, 53, 0.07);
+  color: #a3e635;
+
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  backdrop-filter: blur(10px);
+}
+
+.tag::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a3e635;
+  box-shadow: 0 0 12px #a3e635;
+}
+
+.heading {
+  font-size: clamp(50px, 8vw, 110px);
+  list-style: 1.05;
+  margin: 25px 0;
+}
+.heading span {
+  display: block;
+  color: #a3e635;
+}
+
+.description {
+  color: #999;
+  margin: 25px 0;
+  font-size: 18px;
+}
+
+.explore {
+  background: #a3e635;
+  color: #111;
+  margin-top: 15px;
+}
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80vh;
+  gap: 30px;
+}
+
+.hero-content {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content main {
+  margin-top: 0;
+}
+.visual {
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visual img {
+  width: 120%;
+  max-width: 600px;
+  transform-origin: center;
+  will-change: transform, filter;
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.15));
+}
+
+.glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #a3e635;
+  filter: blur(150px);
+  opacity: 0.15;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding-top: 70px;
+  }
+
+  .visual img {
+    max-width: 300px;
+  }
+}
